@@ -37,7 +37,7 @@ export const EDUCATION: readonly EducationItem[] = [
     logo: '/images/logos/wsti-katowice.svg',
     logoFit: 'padded',
     from: '2018',
-    to: '2021',
+    to: '2022',
   },
   {
     id: 'zsl',

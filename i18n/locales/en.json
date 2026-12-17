@@ -57,9 +57,9 @@
   },
   "about": {
     "title": "From first web pages to complex applications.",
-    "paragraph1": "I'm a Senior Frontend Developer specialising in Vue.js. I've been into programming since middle school and have been building web applications professionally for more than six years. Today I develop complex systems for the hospitality and insurance industries, with a focus on clear interfaces and code that is easy to maintain and extend.",
-    "paragraph2": "For the past two years I've been the lead of the frontend team on a platform for an insurance multi-agency. I designed the application architecture, chose the technologies and set the rules we work by. I work closely with the client - I help refine requirements, propose solutions and turn them into concrete tasks, so that technical decisions support business goals.",
-    "paragraph3": "I treat AI as a working tool, not a fashionable extra. I use Claude Code by clearly defined rules, which lets me work faster without losing control over quality. That's also how this portfolio was built, and its code is publicly available. The same approach makes it easier to step into new areas - I'm currently growing towards backend development in Java and Spring."
+    "paragraph1": "I'm a Senior Frontend Developer specialising in Vue.js. I've been into programming since middle school and have been building web applications professionally for 7 years. Today I develop complex systems for the hospitality and insurance industries, with a focus on clear interfaces and code that is easy to maintain and extend.",
+    "paragraph2": "For the past two years I've been the frontend lead in a team building a platform for an insurance multi-agency. I designed the application architecture, chose the technologies and set the rules we work by. I work closely with the client - I help refine requirements, propose solutions and turn them into concrete tasks, so that technical decisions support business goals.",
+    "paragraph3": "I treat AI as a working tool, not a fashionable extra. I use Claude Code by clearly defined rules, which lets me work faster without losing control over quality. That's also how this portfolio was built, and its code is publicly available. The same approach makes it easier to step into new areas - I'm currently growing towards backend development too."
   },
   "experience": {
     "eyebrow": "Experience and education",
@@ -76,9 +76,9 @@
           "junior": "Junior Frontend Developer (Vue.js)"
         },
         "highlights": {
-          "lead": "I lead the frontend team on a project for an insurance multi-agency. I'm responsible for the application architecture, the choice of technologies (Vue 3, TypeScript, PrimeVue, Pinia, VeeValidate, Zod) and the team's working standards.",
-          "requirements": "I work with the client on requirements analysis, propose solutions and plan the team's work.",
-          "prorms": "In proRMS, a system that helps hotels manage pricing and revenue, I built a new dashboard from scratch and developed further modules of the application, including Price Optimizer with advanced charts.",
+          "lead": "I'm the frontend lead in a team building a platform for an insurance multi-agency. I'm responsible for the application architecture, the choice of technologies (Vue 3, TypeScript, PrimeVue, Pinia, VeeValidate, Zod) and the frontend working standards.",
+          "requirements": "I work with the client on requirements analysis, propose solutions and help plan the team's work.",
+          "prorms": "In proRMS, a system that helps hotels manage pricing and revenue, I took part in rebuilding the dashboard and developed further modules of the application, including Price Optimizer with advanced charts.",
           "backoffice": "I single-handedly delivered the frontend of the proRMS back office - a flexible panel where new pages with forms, tables and charts are built from configuration, without writing additional code."
         }
       },
@@ -138,7 +138,7 @@
     "items": {
       "insurance": {
         "title": "Insurance multi-agency platform",
-        "description": "A complex platform for the insurance industry, where I'm responsible for the frontend architecture and lead the frontend team."
+        "description": "A complex platform for the insurance industry, where I'm the frontend lead, responsible for the frontend architecture."
       },
       "prorms": {
         "title": "proRMS",
@@ -153,7 +153,7 @@
       "label": "Side project · live app",
       "dartsbull": {
         "title": "DartsBull",
-        "description": "A free darts scorer in the browser. A phone at the board reads the darts from its camera, and the score shows on a second phone, a laptop or a TV. I designed and built it on my own - from image analysis to deployment.",
+        "description": "A free darts scorer in the browser. A phone at the board reads the darts from its camera, and the score shows on a second phone, a laptop or a TV. It's my solo project, from image analysis to deployment, built with the help of Claude Code.",
         "link": "Open dartsbull.com",
         "laptopAlt": "DartsBull start screen on a laptop with a game in progress: Adam has 261 points and Ola 236",
         "phoneAlt": "The same DartsBull game on a phone: Adam has thrown T20 and T19"
