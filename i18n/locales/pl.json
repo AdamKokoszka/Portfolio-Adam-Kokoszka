@@ -57,9 +57,9 @@
   },
   "about": {
     "title": "Od pierwszej strony do złożonych aplikacji.",
-    "paragraph1": "Jestem Senior Frontend Developerem specjalizującym się w Vue.js. Programowaniem interesuję się od gimnazjum, a zawodowo tworzę aplikacje webowe od ponad sześciu lat. Dziś rozwijam rozbudowane systemy dla hotelarstwa i branży ubezpieczeniowej, dbając o czytelny interfejs i kod, który łatwo utrzymać i rozwijać.",
-    "paragraph2": "Od dwóch lat jestem liderem zespołu frontendowego w systemie dla multiagencji ubezpieczeniowej. Zaprojektowałem architekturę aplikacji, dobrałem technologie i ustaliłem zasady wspólnej pracy. Blisko współpracuję z klientem - pomagam doprecyzować wymagania, proponuję rozwiązania i przekładam je na konkretne zadania, tak by decyzje techniczne wspierały cele biznesowe.",
-    "paragraph3": "AI traktuję jako narzędzie pracy, a nie modny dodatek. Korzystam z Claude Code według jasno ustalonych zasad, dzięki czemu pracuję szybciej, nie tracąc kontroli nad jakością. W ten sposób powstało też to portfolio, którego kod jest publicznie dostępny. Takie podejście ułatwia mi również wchodzenie w nowe obszary - obecnie rozwijam się w kierunku backendu w Javie i Springu."
+    "paragraph1": "Jestem Senior Frontend Developerem specjalizującym się w Vue.js. Programowaniem interesuję się od gimnazjum, a zawodowo tworzę aplikacje webowe od 7 lat. Dziś rozwijam rozbudowane systemy dla hotelarstwa i branży ubezpieczeniowej, dbając o czytelny interfejs i kod, który łatwo utrzymać i rozwijać.",
+    "paragraph2": "Od dwóch lat jestem liderem frontendu w zespole, który tworzy system dla multiagencji ubezpieczeniowej. Zaprojektowałem architekturę aplikacji, dobrałem technologie i ustaliłem zasady wspólnej pracy. Blisko współpracuję z klientem - pomagam doprecyzować wymagania, proponuję rozwiązania i przekładam je na konkretne zadania, tak by decyzje techniczne wspierały cele biznesowe.",
+    "paragraph3": "AI traktuję jako narzędzie pracy, a nie modny dodatek. Korzystam z Claude Code według jasno ustalonych zasad, dzięki czemu pracuję szybciej, nie tracąc kontroli nad jakością. W ten sposób powstało też to portfolio, którego kod jest publicznie dostępny. Takie podejście ułatwia mi również wchodzenie w nowe obszary - obecnie rozwijam się też w kierunku backendu."
   },
   "experience": {
     "eyebrow": "Doświadczenie i edukacja",
@@ -76,9 +76,9 @@
           "junior": "Junior Frontend Developer (Vue.js)"
         },
         "highlights": {
-          "lead": "Prowadzę zespół frontendowy w projekcie dla multiagencji ubezpieczeniowej. Odpowiadam za architekturę aplikacji, dobór technologii (Vue 3, TypeScript, PrimeVue, Pinia, VeeValidate, Zod) i standardy pracy zespołu.",
-          "requirements": "Współpracuję z klientem przy analizie wymagań, proponuję rozwiązania i planuję pracę zespołu.",
-          "prorms": "W proRMS, systemie wspierającym hotele w zarządzaniu cenami i przychodami, zbudowałem od podstaw nowy dashboard i rozwijałem kolejne moduły aplikacji, w tym Price Optimizer z rozbudowanymi wykresami.",
+          "lead": "Jestem liderem frontendu w zespole, który tworzy system dla multiagencji ubezpieczeniowej. Odpowiadam za architekturę aplikacji, dobór technologii (Vue 3, TypeScript, PrimeVue, Pinia, VeeValidate, Zod) i standardy pracy nad frontendem.",
+          "requirements": "Współpracuję z klientem przy analizie wymagań, proponuję rozwiązania i współplanuję pracę zespołu.",
+          "prorms": "W proRMS, systemie wspierającym hotele w zarządzaniu cenami i przychodami, brałem udział w przebudowie dashboardu i rozwijałem kolejne moduły aplikacji, w tym Price Optimizer z rozbudowanymi wykresami.",
           "backoffice": "Samodzielnie zrealizowałem frontend backoffice’u proRMS - elastycznego panelu, w którym nowe strony z formularzami, tabelami i wykresami powstają na podstawie konfiguracji, bez dopisywania kodu."
         }
       },
@@ -138,7 +138,7 @@
     "items": {
       "insurance": {
         "title": "Multiagencja ubezpieczeniowa",
-        "description": "Rozbudowana platforma dla branży ubezpieczeniowej, w której odpowiadam za architekturę frontendu i prowadzę zespół frontendowy."
+        "description": "Rozbudowana platforma dla branży ubezpieczeniowej, w której jestem liderem frontendu i odpowiadam za jego architekturę."
       },
       "prorms": {
         "title": "proRMS",
@@ -153,7 +153,7 @@
       "label": "Projekt własny · aplikacja dostępna online",
       "dartsbull": {
         "title": "DartsBull",
-        "description": "Darmowy licznik do darta w przeglądarce. Telefon przy tarczy rozpoznaje lotki z kamery, a wynik widać na drugim telefonie, laptopie albo telewizorze. Całość zaprojektowałem i zbudowałem sam - od analizy obrazu po wdrożenie.",
+        "description": "Darmowy licznik do darta w przeglądarce. Telefon przy tarczy rozpoznaje lotki z kamery, a wynik widać na drugim telefonie, laptopie albo telewizorze. To mój samodzielny projekt, od analizy obrazu po wdrożenie, tworzony z pomocą Claude Code.",
         "link": "Otwórz dartsbull.com",
         "laptopAlt": "Ekran startowy DartsBull na laptopie z grą w toku: Adam ma 261 punktów, a Ola 236",
         "phoneAlt": "Ta sama gra w DartsBull na telefonie: Adam rzucił T20 i T19"
